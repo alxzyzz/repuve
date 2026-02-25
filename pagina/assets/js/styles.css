@@ -1,0 +1,28 @@
+document.getElementById("formBusqueda").addEventListener("submit", function (e) {
+    e.preventDefault();
+
+    const formData = new FormData(this);
+
+    let filled = 0;
+    for (let value of formData.values()) {
+        if (value.trim() !== "") filled++;
+    }
+
+    if (filled !== 1) {
+        alert("Ingrese SOLO un criterio de búsqueda");
+        return;
+    }
+
+    fetch("buscar.php", {
+        method: "POST",
+        body: formData
+    })
+    .then(res => res.text())
+    .then(html => {
+        document.getElementById("resultadoTabla").innerHTML = html;
+    })
+    .catch(() => {
+        document.getElementById("resultadoTabla").innerHTML =
+            "<tr><td colspan='6' class='text-center text-danger'>Error en la búsqueda</td></tr>";
+    });
+});
