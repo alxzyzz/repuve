@@ -83,10 +83,14 @@ if ($_POST) {
 <input class="form-control mb-2" name="ejes" placeholder="Número de ejes">
 <input class="form-control mb-2" name="planta_ensamble" placeholder="Planta de ensamble">
 <input class="form-control mb-2" name="institucion" placeholder="Institución que lo inscribió">
+<label class="form-label fw-semibold">Fecha de inscripción</label>
 <input class="form-control mb-2" type="date" name="fecha_inscripcion">
+<label class="form-label fw-semibold">Hora de inscripción</label>
 <input class="form-control mb-2" type="time" name="hora_inscripcion">
 <input class="form-control mb-2" name="entidad_emplaco" placeholder="Entidad que emplacó">
+<label class="form-label fw-semibold">Fecha de emplacado</label>
 <input class="form-control mb-2" type="date" name="fecha_emplacado">
+<label class="form-label fw-semibold">Fecha de actualización</label>
 <input class="form-control mb-2" type="date" name="fecha_actualizacion">
 <input class="form-control mb-2" name="estatus" placeholder="Estatus">
 <textarea class="form-control mb-2" name="datos_complementarios" placeholder="Datos complementarios"></textarea>

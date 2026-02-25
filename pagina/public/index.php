@@ -115,16 +115,59 @@ body {
 
     <hr class="my-4">
 
-    <!-- RESULTADOS (FICHA DETALLADA) -->
-    <table class="table table-bordered mt-4">
-        <tbody id="resultado">
-            <tr>
-                <td colspan="2" class="text-center text-muted">
-                    Ingrese un criterio de búsqueda
-                </td>
-            </tr>
-        </tbody>
-    </table>
+   <!-- TABS -->
+<ul class="nav nav-tabs mt-4" id="vehiculoTabs" role="tablist" style="display:none">
+    <li class="nav-item">
+        <button class="nav-link active" data-bs-toggle="tab" data-bs-target="#info">
+            Información del Vehículo
+        </button>
+    </li>
+    <li class="nav-item">
+        <button class="nav-link" data-bs-toggle="tab" data-bs-target="#fgj">FGJ</button>
+    </li>
+    <li class="nav-item">
+        <button class="nav-link" data-bs-toggle="tab" data-bs-target="#ocra">OCRA</button>
+    </li>
+    <li class="nav-item">
+        <button class="nav-link" data-bs-toggle="tab" data-bs-target="#robo">Robo USA/CAN</button>
+    </li>
+    <li class="nav-item">
+        <button class="nav-link" data-bs-toggle="tab" data-bs-target="#avisos">
+            Avisos Ministeriales/Judiciales
+        </button>
+    </li>
+</ul>
+
+<div class="tab-content border border-top-0 p-4" id="vehiculoTabsContent" style="display:none">
+
+    <!-- TAB 1 -->
+    <div class="tab-pane fade show active" id="info">
+        <div id="resultado">
+            <p class="text-muted text-center">Realice una búsqueda</p>
+        </div>
+    </div>
+
+    <!-- TAB 2 -->
+    <div class="tab-pane fade" id="fgj">
+        <p class="text-muted">Sin información FGJ</p>
+    </div>
+
+    <!-- TAB 3 -->
+    <div class="tab-pane fade" id="ocra">
+        <p class="text-muted">Sin información OCRA</p>
+    </div>
+
+    <!-- TAB 4 -->
+    <div class="tab-pane fade" id="robo">
+        <p class="text-muted">Sin reporte de robo</p>
+    </div>
+
+    <!-- TAB 5 -->
+    <div class="tab-pane fade" id="avisos">
+        <p class="text-muted">Sin avisos judiciales</p>
+    </div>
+
+</div>
 
     <div class="alert alert-custom text-center mt-4">
         Este servicio de consulta es <strong>GRATUITO</strong> de acuerdo con el Artículo 6 de la Ley del Registro Público Vehicular.
